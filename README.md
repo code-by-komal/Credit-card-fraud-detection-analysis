@@ -1,5 +1,5 @@
 # Credit Card Fraud Detection Analysis
-#Created by **Omkar Malgi**
+#Created by **Komal**
 
 A business-focused data analysis project that investigates credit card transactions to identify fraudulent activity, measure key fraud metrics, and present actionable insights using **MySQL, Microsoft Excel, and Tableau**.
 
@@ -158,7 +158,7 @@ The Tableau dashboard enables interactive exploration of fraud metrics and trans
 
 ## Author
 
-**Omkar Malgi**
+**Komal**
 
 Business Analyst | SQL | Excel | Tableau
 
